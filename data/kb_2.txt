@@ -1,0 +1,5 @@
+Services:
+- Web Development: Frontend and backend development using modern frameworks.
+- AI Solutions: Custom models, data pipelines, and proof-of-concept RAG systems.
+- Support: Monthly maintenance and feature enhancements.
+Contact: contact@abctech.example or +92-21-12345678.
